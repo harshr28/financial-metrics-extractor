@@ -11,7 +11,7 @@ Build a **comprehensive and structured database** from publicly available PDFs o
 
 ##  Features
 
--  Upload any financial PDF report.
+-  Upload any financial PDF report such as Investor summary for any IT company.
 -  Automatically extract key financial metrics using smart pattern recognition.
 -  Extract all tabular data from PDFs.
 -  Export results into a well-structured Excel file with metrics and tables.
